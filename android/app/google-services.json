@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "112422745594",
+    "project_id": "abhishek1-c193c",
+    "storage_bucket": "abhishek1-c193c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:112422745594:android:9bf27c1a239ade8d396043",
+        "android_client_info": {
+          "package_name": "com.example.abhishek"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtMWShaEqnW1zj1qVn_aUd8WZFL6-5of4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
